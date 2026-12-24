@@ -1,0 +1,320 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+// NPSN adalah kunci relasi utama antara School, FollowUp, Order, Activation.
+// "No Order" (Order) dan "Nomor Order WFM" (Activation) TIDAK dipakai sebagai FK —
+// sudah divalidasi formatnya berbeda dan tidak match sama sekali (lihat DECISIONS.md).
+//
+// Semua enum di bawah ini di-audit langsung dari nilai unik yang benar-benar muncul
+// di 3 CSV sumber (Data Follow Up, Data Order, Data Aktivasi). @map menjaga nilai
+// mentah di database tetap persis sama dengan string asli CSV (termasuk kapitalisasi,
+// spasi, dan penomoran funnel), walau nama constant Prisma harus SCREAMING_SNAKE_CASE.
+
+enum UserRole {
+  PRESALES
+  AM
+  MANAGEMENT
+}
+
+enum StatusFu {
+  RESPON       @map("Respon")
+  TIDAK_RESPON @map("Tidak Respon")
+  CLOSES       @map("Closes")
+}
+
+enum StatusProduct {
+  INISIASI    @map("1. Inisiasi")
+  SOSIALISASI @map("2. Sosialisasi")
+  PROPOSAL    @map("3. Proposal")
+  DEAL        @map("4. Deal")
+  DELIVERY    @map("5. Delivery")
+  REJECT      @map("6. Reject")
+  RECURRING   @map("7. Recurring")
+  OTHERS      @map("8. Others")
+}
+
+enum Kategori {
+  LOP  @map("LOP")
+  FREE @map("Free")
+  PAID @map("Paid")
+}
+
+enum StatusPortal {
+  BELUM_TERDAFTAR @map("Belum Terdaftar")
+  SUDAH_AKTIF     @map("Sudah Aktif")
+  PROSES_AKTIVASI @map("Proses Aktivasi")
+  TUNGGU_ORDER    @map("Tunggu Order")
+  KEDALUWARSA     @map("Kedaluwarsa")
+}
+
+enum Channel {
+  SCONE_FABD @map("SCONE/FABD")
+  NCX_BIMA   @map("NCX/BIMA")
+  MY_INDIBIZ @map("My Indibiz")
+}
+
+enum CrmOrderType {
+  NEW_INSTALL @map("New Install")
+  RESUME      @map("Resume")
+  MODIFY      @map("Modify")
+}
+
+enum StatusOrder {
+  COMPLETE       @map("Complete")
+  STARTWORK      @map("Startwork")
+  CANCEL         @map("CANCEL")
+  DOES_NOT_EXIST @map("DOES NOT EXIST")
+}
+
+enum JenisPaket {
+  FLATRATE_CONNECTIVITY @map("Pijar Sekolah Flatrate with Connectivity")
+  FLATRATE_STANDALONE   @map("Pijar Sekolah Flatrate with Standalone")
+  ON_CLOUD              @map("PIJAR SEKOLAH On Cloud")
+  TIDAK_ADA_KETERANGAN  @map("Tidak Ada Keterangan")
+}
+
+enum Jenjang {
+  SD_MI   @map("SD/MI")
+  SMP_MTS @map("SMP/MTS")
+  SMA_MA  @map("SMA/MA")
+  SMK_MAK @map("SMK/MAK")
+}
+
+enum TipeAktivasi {
+  PREPAID         @map("Prepaid")
+  POSTPAID        @map("Postpaid")
+  UJI_COBA_GRATIS @map("Uji Coba Gratis")
+}
+
+enum StatusPembayaran {
+  DIBAYAR        @map("Dibayar")
+  PROSES_TAGIHAN @map("Proses Tagihan")
+  FREE           @map("Free")
+}
+
+enum StatusAktivasi {
+  BELUM_DIPROSES  @map("Belum Diproses")
+  SUDAH_AKTIF     @map("Sudah Aktif")
+  PROSES_AKTIVASI @map("Proses Aktivasi")
+  TUNGGU_ORDER    @map("Tunggu Order")
+  KEDALUWARSA     @map("Kedaluwarsa")
+}
+
+enum StatusWfm {
+  COMPLETE  @map("Complete")
+  STARTWORK @map("Startwork")
+  NON_WFM   @map("Non-WFM")
+}
+
+enum StatusBimtek {
+  SUDAH_SOSIALISASI @map("Sudah Sosialisasi")
+  SUDAH_BIMTEK      @map("Sudah BIMTEK")
+  SELESAI           @map("Selesai")
+  BELUM_SOSIALISASI @map("Belum Sosialisasi")
+}
+
+// Diaudit dari dropdown validasi data resmi di Google Sheets Data Follow Up
+// (kolom Regional), bukan cuma sampel baris CSV — mencakup kode organisasi
+// internal (BUD) dan opsi terbuka "Other".
+enum Regional {
+  DWS_BUD @map("DWS (BUD)")
+  DGS_BUD @map("DGS (BUD)")
+  DSS_BUD @map("DSS (BUD)")
+  DPS_BUD @map("DPS (BUD)")
+  REG_1   @map("REG-1")
+  REG_2   @map("REG-2")
+  REG_3   @map("REG-3")
+  REG_4   @map("REG-4")
+  REG_5   @map("REG-5")
+  OTHER   @map("Other")
+}
+
+// Diaudit dari dropdown validasi data resmi di Google Sheets Data Follow Up
+// (kolom Witel).
+enum Witel {
+  ACEH                  @map("Aceh")
+  SUMUT                 @map("Sumut")
+  RIAU                  @map("Riau")
+  SUMBAR_JAMBI          @map("Sumbar Jambi")
+  SUMBAGSEL             @map("Sumbagsel")
+  LAMPUNG_BENGKULU      @map("Lampung Bengkulu")
+  BANTEN                @map("Banten")
+  JAKARTA_INNER         @map("Jakarta Inner")
+  JAKARTA_CENTRUM       @map("Jakarta Centrum")
+  JAKARTA_OUTER         @map("Jakarta Outer")
+  BEKASI_KARAWANG       @map("Bekasi Karawang")
+  BANDUNG               @map("Bandung")
+  PRIANGAN_TIMUR        @map("Priangan Timur")
+  SURAMADU              @map("Suramadu")
+  JATIM_TIMUR           @map("Jatim Timur")
+  JATIM_BARAT           @map("Jatim Barat")
+  BALI                  @map("Bali")
+  NUSA_TENGGARA         @map("Nusa Tenggara")
+  SEMARANG_JATENG_UTARA @map("Semarang Jateng Utara")
+  YOGYA_JATENG_SELATAN  @map("Yogya Jateng Selatan")
+  SOLO_JATENG_TIMUR     @map("Solo Jateng Timur")
+  BALIKPAPAN            @map("Balikpapan")
+  SULBAGSEL             @map("Sulbagsel")
+  SULBAGTENG            @map("Sulbagteng")
+  SUMALUT               @map("Sumalut")
+  PAPUA                 @map("Papua")
+  PAPUA_BARAT           @map("Papua Barat")
+  KALBAR                @map("Kalbar")
+  KALSELTENG            @map("Kalselteng")
+  KALTIMTARA            @map("Kaltimtara")
+}
+
+model User {
+  id                String    @id @default(cuid())
+  name              String
+  email             String    @unique
+  phone             String?
+  role              UserRole
+  witel             Witel? // wilayah tanggung jawab, relevan untuk Presales/AM — metadata/default saja, tidak membatasi akses
+  regional          Regional?
+  notifyEmail       Boolean   @default(true)
+  notifyWeeklyRecap Boolean   @default(false)
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+
+  followUps       FollowUp[]      @relation("FollowUpPic")
+  assignedSchools School[]        @relation("SchoolAssignedTo")
+  monthlyTargets  MonthlyTarget[]
+
+  @@map("users")
+}
+
+// Target performa bulanan per AM/Presales. Setiap orang (atau Management atas
+// nama orang lain) hanya boleh punya SATU target per bulan — ditegakkan lewat
+// @@unique, bukan histori (target bulan lalu tidak berubah walau diedit lagi
+// setelah bulan berikutnya dimulai, karena month/year jadi bagian identitas).
+model MonthlyTarget {
+  id             String   @id @default(cuid())
+  userId         String
+  user           User     @relation(fields: [userId], references: [id])
+  month          Int // 1-12
+  year           Int
+  targetDeal     Int
+  targetFollowUp Int
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  @@unique([userId, month, year])
+  @@map("monthly_targets")
+}
+
+// Master data sekolah. NPSN dipakai sebagai primary key karena itu identifier
+// unik & stabil di seluruh 3 sumber data (Follow Up, Order, Aktivasi).
+model School {
+  npsn           String   @id
+  schoolName     String
+  jenjang        Jenjang? // hanya ada di data Order
+  regional       Regional
+  witel          Witel
+  assignedUserId String? // AM/Presales yang berhak mengedit sekolah ini
+  assignedTo     User?    @relation("SchoolAssignedTo", fields: [assignedUserId], references: [id])
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  followUps   FollowUp[]
+  orders      Order[]
+  activations Activation[]
+
+  @@index([assignedUserId])
+  @@map("schools")
+}
+
+// Catatan historis interaksi sales/operasional harian per sekolah.
+model FollowUp {
+  id            String        @id @default(cuid())
+  npsn          String
+  school        School        @relation(fields: [npsn], references: [npsn])
+  picUserId     String?
+  pic           User?         @relation("FollowUpPic", fields: [picUserId], references: [id])
+  picName       String // nama PIC mentah dari CSV, dipakai kalau belum ter-link ke User
+  fuDate        DateTime // gabungan DD/MM/YY dari CSV
+  week          String // "Minggu 1".."Minggu 4"
+  regional      Regional
+  witel         Witel
+  customerName  String
+  customerPhone String
+  statusFu      StatusFu
+  hasilFu       String // teks bebas hasil follow up
+  statusProduct StatusProduct
+  kategori      Kategori
+  statusPortal  StatusPortal
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
+
+  @@index([npsn])
+  @@map("follow_ups")
+}
+
+// Data transaksi order. "No order" disimpan sebagai identifier unik order itu
+// sendiri, BUKAN sebagai FK ke Activation.
+model Order {
+  id           String       @id @default(cuid())
+  noOrder      String       @unique // SC100... / kode CRM lain
+  npsn         String
+  school       School       @relation(fields: [npsn], references: [npsn])
+  agentClosed  String
+  channel      Channel
+  orderDate    DateTime // gabungan Tanggal/Bulan/Tahun dari CSV
+  orderTime    String // "Jam masuk Order", format HH:mm mentah dari CSV
+  crmOrderType CrmOrderType
+  segmen       String // Edu, dst. — belum ada varian lain teramati, biarkan String
+  customerName String
+  jenjang      Jenjang
+  regional     Regional
+  witel        Witel
+  statusOrder  StatusOrder
+  jenisPaket   JenisPaket
+  createdAt    DateTime     @default(now())
+  updatedAt    DateTime     @updatedAt
+
+  @@index([npsn])
+  @@map("orders")
+}
+
+// Status aktivasi teknis portal, pembayaran, WFM, BIMTEK.
+// jumlah_siswa/guru/orang_tua dan periode (lama_berlangganan) berasal dari sini,
+// BUKAN dari Order mentah.
+model Activation {
+  id               String           @id @default(cuid())
+  idAktivasi       String           @unique // BUNDLING-... / PJR-...
+  npsn             String
+  school           School           @relation(fields: [npsn], references: [npsn])
+  tipeAktivasi     TipeAktivasi
+  tanggalPengajuan DateTime
+  tanggalBerakhir  DateTime?
+  periode          String // "1 bulan", "12 bulan", dst. — lama_berlangganan
+  jumlahSiswa      Int
+  jumlahOrangTua   Int
+  jumlahGuru       Int
+  regional         Regional
+  witel            Witel
+  statusPembayaran StatusPembayaran
+  statusAktivasi   StatusAktivasi
+  statusWfm        StatusWfm
+  statusBimtek     StatusBimtek
+  nomorOrderWfm    String? // format WFM-YYYY-NPSN, referensi mentah saja — bukan FK
+  tanggalOrderWfm  DateTime?
+  createdAt        DateTime         @default(now())
+  updatedAt        DateTime         @updatedAt
+
+  @@index([npsn])
+  @@map("activations")
+}

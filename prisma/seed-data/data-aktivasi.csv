@@ -1,0 +1,71 @@
+Tipe Aktivasi,ID Aktivasi,Tanggal Pengajuan / Aktivasi,Tanggal Berakhir,Nama Sekolah,NPSN,Periode,Jumlah Siswa,Jumlah Orang Tua,Jumlah Guru,Regional,Witel,Status Pembayaran,Status Aktivasi,Status WFM,Status BIMTEK,Nomor Order WFM,Tanggal Order WFM
+Uji Coba Gratis,PJR-1784800000,2026-05-17,2026-06-17,SMPIT 26 Bandung,22725670,1 bulan,170,159,23,REG-2,Bandung,Free,Sudah Aktif,Complete,Sudah BIMTEK,WFM-2026-22725670,2026-05-15
+Uji Coba Gratis,PJR-1784800001,2026-06-01,2026-07-01,SDIT 23 Padang,98825013,1 bulan,707,586,28,REG-1,Sumbar Jambi,Free,Sudah Aktif,Complete,Belum Sosialisasi,WFM-2026-98825013,2026-05-30
+Uji Coba Gratis,PJR-1784800002,2026-07-28,2026-08-28,SD Negeri 5 Samarinda,62591470,1 bulan,277,247,39,REG-4,Kaltimtara,Free,Proses Aktivasi,Startwork,Sudah BIMTEK,WFM-2026-62591470,2026-07-26
+Uji Coba Gratis,PJR-1784800003,2026-08-09,2026-09-09,MI Nurul 13 Kediri,72701999,1 bulan,435,376,53,REG-3,Jatim Barat,Free,Sudah Aktif,Complete,Sudah BIMTEK,WFM-2026-72701999,2026-08-06
+Prepaid,BUNDLING-240000,2026-06-25,2028-06-25,SMP Muhammadiyah 26 Pekanbaru,47335118,24 bulan,665,516,57,REG-1,Riau,Proses Tagihan,Proses Aktivasi,Startwork,Sudah Sosialisasi,WFM-2026-47335118,2026-06-22
+Uji Coba Gratis,PJR-1784800004,2026-06-19,2026-07-19,SMA Kristen 18 Yogyakarta,24769156,1 bulan,654,619,27,REG-3,Yogya Jateng Selatan,Free,Sudah Aktif,Complete,Selesai,WFM-2026-24769156,2026-06-19
+Postpaid,BUNDLING-240001,2026-03-10,2031-03-10,SDIT 7 Palu,10825404,60 bulan,396,330,57,REG-5,Sulbagteng,Dibayar,Sudah Aktif,Complete,Sudah BIMTEK,WFM-2026-10825404,2026-03-09
+Postpaid,BUNDLING-240002,2026-06-09,2028-06-09,SD Islam 22 Pekanbaru,71541014,24 bulan,404,323,22,REG-1,Riau,Proses Tagihan,Tunggu Order,Startwork,Belum Sosialisasi,WFM-2026-71541014,2026-06-06
+Postpaid,BUNDLING-240003,2026-07-02,2031-07-02,SMA Kristen 17 Semarang,79418830,60 bulan,747,694,35,REG-3,Semarang Jateng Utara,Dibayar,Sudah Aktif,Complete,Selesai,WFM-2026-79418830,2026-07-02
+Prepaid,BUNDLING-240004,2026-06-01,2031-06-01,SD Negeri 6 Jakarta Timur,77647347,60 bulan,403,376,46,REG-2,Jakarta Outer,Dibayar,Sudah Aktif,Complete,Selesai,WFM-2026-77647347,2026-06-01
+Postpaid,BUNDLING-240005,2026-03-30,2028-03-30,SMA Kristen 24 Bandar Lampung,34959865,24 bulan,414,387,20,REG-1,Lampung Bengkulu,Proses Tagihan,Proses Aktivasi,Startwork,Sudah BIMTEK,WFM-2026-34959865,2026-03-27
+Prepaid,BUNDLING-240006,2026-05-04,2028-05-04,SMPIT 12 Malang,92743633,24 bulan,237,208,25,REG-3,Jatim Timur,Dibayar,Belum Diproses,Non-WFM,Sudah Sosialisasi,WFM-2026-92743633,2026-05-02
+Postpaid,BUNDLING-240007,2026-03-03,2026-09-03,SMPIT 11 Tangerang,54970342,6 bulan,400,367,39,REG-2,Banten,Proses Tagihan,Tunggu Order,Startwork,Selesai,WFM-2026-54970342,2026-03-03
+Postpaid,BUNDLING-240008,2026-02-24,2027-02-24,SMA Kristen 14 Pontianak,11262170,12 bulan,376,347,30,REG-4,Kalbar,Dibayar,Proses Aktivasi,Startwork,Selesai,WFM-2026-11262170,2026-02-23
+Postpaid,BUNDLING-240009,2026-05-18,2028-05-18,SD Islam 28 Palembang,61242350,24 bulan,362,314,21,REG-1,Sumbagsel,Dibayar,Sudah Aktif,Complete,Sudah BIMTEK,WFM-2026-61242350,2026-05-18
+Prepaid,BUNDLING-240010,2026-03-22,2031-03-22,SMK Kristen 19 Samarinda,12813122,60 bulan,648,588,50,REG-4,Kaltimtara,Proses Tagihan,Tunggu Order,Startwork,Sudah Sosialisasi,WFM-2026-12813122,2026-03-19
+Uji Coba Gratis,PJR-1784800005,2026-03-08,2026-04-08,SMK Kristen 25 Tasikmalaya,16063451,1 bulan,830,653,16,REG-2,Priangan Timur,Free,Kedaluwarsa,Startwork,Sudah Sosialisasi,WFM-2026-16063451,2026-03-08
+Postpaid,BUNDLING-240011,2026-02-27,2026-08-27,MI Nurul 30 Yogyakarta,27918793,6 bulan,346,291,32,REG-3,Yogya Jateng Selatan,Dibayar,Sudah Aktif,Complete,Sudah Sosialisasi,WFM-2026-27918793,2026-02-26
+Postpaid,BUNDLING-240012,2026-03-11,2027-03-11,SMK Muhammadiyah 15 Banda Aceh,28813688,12 bulan,496,383,42,REG-1,Aceh,Dibayar,Sudah Aktif,Complete,Sudah Sosialisasi,WFM-2026-28813688,2026-03-11
+Prepaid,BUNDLING-240013,2026-05-09,2031-05-09,SMK Kristen 21 Makassar,84241832,60 bulan,266,246,44,REG-5,Sulbagsel,Dibayar,Proses Aktivasi,Startwork,Sudah Sosialisasi,WFM-2026-84241832,2026-05-09
+Uji Coba Gratis,PJR-1784800006,2026-05-14,2026-06-14,SMP Negeri 25 Mataram,40473464,1 bulan,326,307,19,REG-3,Nusa Tenggara,Free,Proses Aktivasi,Startwork,Selesai,WFM-2026-40473464,2026-05-12
+Prepaid,BUNDLING-240014,2026-05-20,2028-05-20,SMA Islam 6 Pontianak,49837264,24 bulan,194,155,12,REG-4,Kalbar,Dibayar,Belum Diproses,Non-WFM,Sudah BIMTEK,WFM-2026-49837264,2026-05-17
+Postpaid,BUNDLING-240015,2026-07-24,2027-07-24,SDIT 25 Denpasar,20464463,12 bulan,405,362,44,REG-3,Bali,Proses Tagihan,Tunggu Order,Startwork,Sudah BIMTEK,WFM-2026-20464463,2026-07-21
+Prepaid,BUNDLING-240016,2026-03-02,2027-03-02,SMA Kristen 28 Tangerang,92765392,12 bulan,621,498,25,REG-2,Banten,Dibayar,Sudah Aktif,Complete,Sudah BIMTEK,WFM-2026-92765392,2026-02-27
+Uji Coba Gratis,PJR-1784800007,2026-03-25,2026-04-25,SD Islam 22 Manado,22622598,1 bulan,158,132,55,REG-5,Sumalut,Free,Proses Aktivasi,Startwork,Selesai,WFM-2026-22622598,2026-03-22
+Prepaid,BUNDLING-240017,2026-07-12,2027-07-12,SD Negeri 2 Banjarmasin,89843713,12 bulan,715,659,56,REG-4,Kalselteng,Proses Tagihan,Tunggu Order,Startwork,Belum Sosialisasi,WFM-2026-89843713,2026-07-11
+Prepaid,BUNDLING-240018,2026-04-13,2027-04-13,MTs Negeri 26 Manokwari,31418263,12 bulan,175,146,30,REG-5,Papua Barat,Dibayar,Proses Aktivasi,Startwork,Sudah BIMTEK,WFM-2026-31418263,2026-04-12
+Uji Coba Gratis,PJR-1784800008,2026-07-11,2026-08-11,SMA Islam 12 Bandung,54316335,1 bulan,353,299,49,REG-2,Bandung,Free,Belum Diproses,Non-WFM,Selesai,WFM-2026-54316335,2026-07-09
+Uji Coba Gratis,PJR-1784800009,2026-06-30,2026-07-30,SMK Negeri 16 Pekanbaru,50790778,1 bulan,496,430,47,REG-1,Riau,Free,Belum Diproses,Non-WFM,Sudah Sosialisasi,WFM-2026-50790778,2026-06-29
+Uji Coba Gratis,PJR-1784800010,2026-05-09,2026-06-09,SMA Kristen 4 Manokwari,65527226,1 bulan,427,377,20,REG-5,Papua Barat,Free,Sudah Aktif,Complete,Selesai,WFM-2026-65527226,2026-05-06
+Uji Coba Gratis,PJR-1784800011,2026-03-22,2026-04-22,SMP Muhammadiyah 4 Banjarmasin,79237199,1 bulan,822,711,54,REG-4,Kalselteng,Free,Belum Diproses,Non-WFM,Selesai,WFM-2026-79237199,2026-03-22
+Prepaid,BUNDLING-240019,2026-04-19,2026-10-19,SDIT 19 Palembang,14342190,6 bulan,539,499,40,REG-1,Sumbagsel,Dibayar,Sudah Aktif,Complete,Sudah Sosialisasi,WFM-2026-14342190,2026-04-17
+Postpaid,BUNDLING-240020,2026-06-16,2027-06-16,SMA Negeri 2 Banjarmasin,81812753,12 bulan,481,391,31,REG-4,Kalselteng,Dibayar,Sudah Aktif,Complete,Selesai,WFM-2026-81812753,2026-06-13
+Prepaid,BUNDLING-240021,2026-08-14,2028-08-14,SMPIT 4 Bandung,75037466,24 bulan,787,745,15,REG-2,Bandung,Dibayar,Sudah Aktif,Complete,Selesai,WFM-2026-75037466,2026-08-13
+Prepaid,BUNDLING-240022,2026-03-13,2031-03-13,SMA Islam 5 Bandar Lampung,37165739,60 bulan,816,750,29,REG-1,Lampung Bengkulu,Proses Tagihan,Proses Aktivasi,Startwork,Sudah BIMTEK,WFM-2026-37165739,2026-03-12
+Uji Coba Gratis,PJR-1784800012,2026-02-28,2026-03-28,SMA Negeri 24 Pekanbaru,47851597,1 bulan,295,271,60,REG-1,Riau,Free,Proses Aktivasi,Startwork,Selesai,WFM-2026-47851597,2026-02-27
+Uji Coba Gratis,PJR-1784800013,2026-03-05,2026-04-05,MA Negeri 1 Jakarta Timur,94930720,1 bulan,344,313,22,REG-2,Jakarta Outer,Free,Proses Aktivasi,Startwork,Sudah Sosialisasi,WFM-2026-94930720,2026-03-02
+Postpaid,BUNDLING-240023,2026-04-08,2027-04-08,SD Negeri 23 Solo,32479187,12 bulan,502,378,28,REG-3,Solo Jateng Timur,Dibayar,Sudah Aktif,Complete,Sudah BIMTEK,WFM-2026-32479187,2026-04-08
+Prepaid,BUNDLING-240024,2026-03-06,2031-03-06,MAK Negeri 29 Banjarmasin,35622798,60 bulan,503,448,32,REG-4,Kalselteng,Dibayar,Sudah Aktif,Complete,Selesai,WFM-2026-35622798,2026-03-06
+Uji Coba Gratis,PJR-1784800014,2026-05-08,2026-06-08,MAK Negeri 3 Palembang,94946625,1 bulan,611,471,30,REG-1,Sumbagsel,Free,Belum Diproses,Non-WFM,Sudah Sosialisasi,WFM-2026-94946625,2026-05-07
+Uji Coba Gratis,PJR-1784800015,2026-03-25,2026-04-25,SMA Kristen 20 Malang,85089458,1 bulan,549,482,32,REG-3,Jatim Timur,Free,Sudah Aktif,Complete,Selesai,WFM-2026-85089458,2026-03-25
+Postpaid,BUNDLING-240025,2026-04-27,2027-04-27,SMP Negeri 27 Yogyakarta,46452275,12 bulan,839,755,18,REG-3,Yogya Jateng Selatan,Dibayar,Sudah Aktif,Complete,Belum Sosialisasi,WFM-2026-46452275,2026-04-25
+Uji Coba Gratis,PJR-1784800016,2026-06-25,2026-07-25,SMA Negeri 15 Pontianak,27111568,1 bulan,168,133,43,REG-4,Kalbar,Free,Belum Diproses,Non-WFM,Sudah BIMTEK,WFM-2026-27111568,2026-06-25
+Uji Coba Gratis,PJR-1784800017,2026-07-18,2026-08-18,MA Negeri 29 Jayapura,34896498,1 bulan,281,230,17,REG-5,Papua,Free,Belum Diproses,Non-WFM,Belum Sosialisasi,WFM-2026-34896498,2026-07-15
+Postpaid,BUNDLING-240026,2026-05-30,2028-05-30,SD Islam 9 Palembang,79180076,24 bulan,527,401,51,REG-1,Sumbagsel,Dibayar,Sudah Aktif,Complete,Sudah Sosialisasi,WFM-2026-79180076,2026-05-29
+Postpaid,BUNDLING-240027,2026-06-30,2027-06-30,MI Nurul 3 Bekasi,77381453,12 bulan,719,623,15,REG-2,Bekasi Karawang,Dibayar,Sudah Aktif,Complete,Sudah BIMTEK,WFM-2026-77381453,2026-06-28
+Uji Coba Gratis,PJR-1784800018,2026-05-26,2026-06-26,SMPIT 28 Banjarmasin,68029386,1 bulan,607,480,56,REG-4,Kalselteng,Free,Proses Aktivasi,Startwork,Sudah Sosialisasi,WFM-2026-68029386,2026-05-25
+Uji Coba Gratis,PJR-1784800019,2026-03-01,2026-04-01,SD Islam 4 Manado,56792326,1 bulan,783,646,50,REG-5,Sumalut,Free,Belum Diproses,Non-WFM,Selesai,WFM-2026-56792326,2026-02-26
+Prepaid,BUNDLING-240028,2026-04-08,2028-04-08,SMPIT 28 Bekasi,37004624,24 bulan,738,586,37,REG-2,Bekasi Karawang,Dibayar,Sudah Aktif,Complete,Selesai,WFM-2026-37004624,2026-04-08
+Postpaid,BUNDLING-240029,2026-06-20,2031-06-20,MTs Negeri 28 Balikpapan,66836684,60 bulan,318,249,33,REG-4,Balikpapan,Dibayar,Kedaluwarsa,Startwork,Belum Sosialisasi,WFM-2026-66836684,2026-06-19
+Postpaid,BUNDLING-240030,2026-04-05,2027-04-05,MAK Negeri 14 Jayapura,44567789,12 bulan,681,644,38,REG-5,Papua,Proses Tagihan,Tunggu Order,Startwork,Selesai,WFM-2026-44567789,2026-04-05
+Postpaid,BUNDLING-240031,2026-02-28,2028-02-28,SMK Negeri 14 Pekanbaru,18838422,24 bulan,618,542,50,REG-1,Riau,Dibayar,Proses Aktivasi,Startwork,Selesai,WFM-2026-18838422,2026-02-26
+Postpaid,BUNDLING-240032,2026-05-01,2031-05-01,SMK Negeri 6 Solo,14703184,60 bulan,518,394,50,REG-3,Solo Jateng Timur,Dibayar,Proses Aktivasi,Startwork,Sudah Sosialisasi,WFM-2026-14703184,2026-05-01
+Uji Coba Gratis,PJR-1784800020,2026-04-24,2026-05-24,SDIT 9 Kediri,58952477,1 bulan,763,658,27,REG-3,Jatim Barat,Free,Belum Diproses,Non-WFM,Sudah BIMTEK,WFM-2026-58952477,2026-04-21
+Postpaid,BUNDLING-240033,2026-05-14,2031-05-14,MAK Negeri 14 Banjarmasin,59598662,60 bulan,536,498,48,REG-4,Kalselteng,Proses Tagihan,Proses Aktivasi,Startwork,Selesai,WFM-2026-59598662,2026-05-11
+Postpaid,BUNDLING-240034,2026-08-13,2031-08-13,MA Negeri 28 Banda Aceh,82367033,60 bulan,266,224,45,REG-1,Aceh,Dibayar,Kedaluwarsa,Startwork,Belum Sosialisasi,WFM-2026-82367033,2026-08-10
+Uji Coba Gratis,PJR-1784800021,2026-06-14,2026-07-14,SMP Negeri 9 Balikpapan,45917103,1 bulan,744,586,19,REG-4,Balikpapan,Free,Proses Aktivasi,Startwork,Sudah Sosialisasi,WFM-2026-45917103,2026-06-13
+Uji Coba Gratis,PJR-1784800022,2026-06-26,2026-07-26,SMA Islam 7 Manado,51375490,1 bulan,330,311,31,REG-5,Sumalut,Free,Sudah Aktif,Complete,Sudah Sosialisasi,WFM-2026-51375490,2026-06-26
+Prepaid,BUNDLING-240035,2026-06-13,2026-12-13,SMP Muhammadiyah 8 Bandar Lampung,51924270,6 bulan,706,654,12,REG-1,Lampung Bengkulu,Dibayar,Sudah Aktif,Complete,Sudah Sosialisasi,WFM-2026-51924270,2026-06-10
+Postpaid,BUNDLING-240036,2026-08-18,2027-08-18,MAK Negeri 28 Yogyakarta,27132423,12 bulan,571,499,32,REG-3,Yogya Jateng Selatan,Proses Tagihan,Tunggu Order,Startwork,Belum Sosialisasi,WFM-2026-27132423,2026-08-17
+Postpaid,BUNDLING-240037,2026-08-05,2027-02-05,SMPIT 1 Palembang,32531666,6 bulan,495,417,17,REG-1,Sumbagsel,Dibayar,Belum Diproses,Non-WFM,Selesai,WFM-2026-32531666,2026-08-03
+Prepaid,BUNDLING-240038,2026-04-08,2028-04-08,SD Negeri 3 Palu,51684966,24 bulan,467,405,12,REG-5,Sulbagteng,Proses Tagihan,Tunggu Order,Startwork,Belum Sosialisasi,WFM-2026-51684966,2026-04-05
+Uji Coba Gratis,PJR-1784800023,2026-03-13,2026-04-13,SMP Negeri 21 Malang,55405718,1 bulan,471,366,26,REG-3,Jatim Timur,Free,Belum Diproses,Non-WFM,Selesai,WFM-2026-55405718,2026-03-10
+Postpaid,BUNDLING-240039,2026-04-26,2028-04-26,MA Negeri 2 Malang,11705748,24 bulan,267,213,27,REG-3,Jatim Timur,Dibayar,Sudah Aktif,Complete,Sudah BIMTEK,WFM-2026-11705748,2026-04-23
+Prepaid,BUNDLING-240040,2026-05-29,2026-11-29,SMA Kristen 6 Tasikmalaya,36267744,6 bulan,238,202,13,REG-2,Priangan Timur,Dibayar,Sudah Aktif,Complete,Sudah Sosialisasi,WFM-2026-36267744,2026-05-28
+Uji Coba Gratis,PJR-1784800024,2026-03-03,2026-04-03,SDIT 14 Palembang,79995476,1 bulan,255,237,50,REG-1,Sumbagsel,Free,Sudah Aktif,Complete,Sudah Sosialisasi,WFM-2026-79995476,2026-03-02
+Postpaid,BUNDLING-240041,2026-03-04,2026-09-04,MI Nurul 20 Manokwari,92852036,6 bulan,737,588,39,REG-5,Papua Barat,Dibayar,Proses Aktivasi,Startwork,Selesai,WFM-2026-92852036,2026-03-02
+Postpaid,BUNDLING-240042,2026-07-13,2027-07-13,SMK Muhammadiyah 24 Yogyakarta,10725916,12 bulan,159,123,36,REG-3,Yogya Jateng Selatan,Dibayar,Sudah Aktif,Complete,Belum Sosialisasi,WFM-2026-10725916,2026-07-12
+Postpaid,BUNDLING-240043,2026-06-04,2028-06-04,MA Negeri 16 Padang,69460156,24 bulan,461,413,39,REG-1,Sumbar Jambi,Dibayar,Proses Aktivasi,Startwork,Belum Sosialisasi,WFM-2026-69460156,2026-06-04
+Postpaid,BUNDLING-240044,2026-07-18,2028-07-18,MAK Negeri 13 Palembang,89675715,24 bulan,660,546,41,REG-1,Sumbagsel,Dibayar,Sudah Aktif,Complete,Sudah Sosialisasi,WFM-2026-89675715,2026-07-15

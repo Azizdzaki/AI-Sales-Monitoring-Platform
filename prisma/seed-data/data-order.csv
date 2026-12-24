@@ -1,0 +1,56 @@
+Agent Closed,Channel,Tanggal,Bulan,Tahun,Jam masuk Order,CRM Order Type,Segmen,No order,NPSN,Customer Name,Jenjang,Regional,Witel,Status Order,Jenis paket
+Fredy,SCONE/FABD,31,7,2026,16:06,New Install,Edu,SC1002241000,50467370,SMK Kristen 26 Medan,SMK/MAK,REG-1,Sumut,DOES NOT EXIST,Pijar Sekolah Flatrate with Standalone
+Rosa,SCONE/FABD,29,6,2026,17:24,Resume,Edu,SC1002241001,47335118,SMP Muhammadiyah 26 Pekanbaru,SMP/MTS,REG-1,Riau,Startwork,Pijar Sekolah Flatrate with Connectivity
+Rosa,SCONE/FABD,3,8,2026,16:08,New Install,Edu,SC1002241002,10825404,SDIT 7 Palu,SD/MI,REG-5,Sulbagteng,Complete,Pijar Sekolah Flatrate with Connectivity
+Fredy,NCX/BIMA,4,8,2026,07:45,New Install,Edu,1-43000001003,71541014,SD Islam 22 Pekanbaru,SD/MI,REG-1,Riau,Startwork,Pijar Sekolah Flatrate with Connectivity
+Helmi,My Indibiz,27,7,2026,12:37,Resume,Edu,147001004,79418830,SMA Kristen 17 Semarang,SMA/MA,REG-3,Semarang Jateng Utara,Startwork,Pijar Sekolah Flatrate with Connectivity
+Fiqih,My Indibiz,4,7,2026,12:09,Resume,Edu,147001005,77647347,SD Negeri 6 Jakarta Timur,SD/MI,REG-2,Jakarta Outer,Startwork,Pijar Sekolah Flatrate with Connectivity
+Tegar,My Indibiz,24,6,2026,15:31,Modify,Edu,147001006,34959865,SMA Kristen 24 Bandar Lampung,SMA/MA,REG-1,Lampung Bengkulu,Startwork,Pijar Sekolah Flatrate with Standalone
+Fredy,My Indibiz,3,8,2026,16:10,New Install,Edu,147001007,92743633,SMPIT 12 Malang,SMP/MTS,REG-3,Jatim Timur,Complete,PIJAR SEKOLAH On Cloud
+Helmi,My Indibiz,15,7,2026,13:44,Modify,Edu,147001008,54970342,SMPIT 11 Tangerang,SMP/MTS,REG-2,Banten,Complete,Tidak Ada Keterangan
+Tegar,NCX/BIMA,1,8,2026,11:52,Modify,Edu,1-43000001009,11262170,SMA Kristen 14 Pontianak,SMA/MA,REG-4,Kalbar,Startwork,Pijar Sekolah Flatrate with Connectivity
+Tegar,NCX/BIMA,19,7,2026,07:05,Resume,Edu,1-43000001010,61242350,SD Islam 28 Palembang,SD/MI,REG-1,Sumbagsel,Complete,PIJAR SEKOLAH On Cloud
+Fiqih,NCX/BIMA,18,7,2026,10:33,Modify,Edu,1-43000001011,12813122,SMK Kristen 19 Samarinda,SMK/MAK,REG-4,Kaltimtara,Complete,PIJAR SEKOLAH On Cloud
+Helmi,My Indibiz,5,7,2026,07:19,New Install,Edu,147001012,27918793,MI Nurul 30 Yogyakarta,SD/MI,REG-3,Yogya Jateng Selatan,Complete,Pijar Sekolah Flatrate with Standalone
+Fredy,My Indibiz,25,6,2026,07:36,Modify,Edu,147001013,20335452,SMK Kristen 5 Palembang,SMK/MAK,REG-1,Sumbagsel,CANCEL,PIJAR SEKOLAH On Cloud
+Helmi,SCONE/FABD,1,8,2026,10:23,New Install,Edu,SC1002241014,28813688,SMK Muhammadiyah 15 Banda Aceh,SMK/MAK,REG-1,Aceh,Startwork,Tidak Ada Keterangan
+Rosa,SCONE/FABD,4,7,2026,11:04,Modify,Edu,SC1002241015,84241832,SMK Kristen 21 Makassar,SMK/MAK,REG-5,Sulbagsel,Complete,Pijar Sekolah Flatrate with Standalone
+Fiqih,NCX/BIMA,27,7,2026,11:10,New Install,Edu,1-43000001016,49837264,SMA Islam 6 Pontianak,SMA/MA,REG-4,Kalbar,Startwork,Pijar Sekolah Flatrate with Standalone
+Rosa,My Indibiz,19,7,2026,12:19,Resume,Edu,147001017,20464463,SDIT 25 Denpasar,SD/MI,REG-3,Bali,Complete,Pijar Sekolah Flatrate with Connectivity
+Fredy,NCX/BIMA,17,7,2026,14:41,Modify,Edu,1-43000001018,92765392,SMA Kristen 28 Tangerang,SMA/MA,REG-2,Banten,Startwork,Tidak Ada Keterangan
+Rosa,NCX/BIMA,2,8,2026,16:29,New Install,Edu,1-43000001019,68820358,SMK Negeri 4 Mataram,SMK/MAK,REG-3,Nusa Tenggara,CANCEL,PIJAR SEKOLAH On Cloud
+Helmi,SCONE/FABD,4,7,2026,11:29,New Install,Edu,SC1002241020,89843713,SD Negeri 2 Banjarmasin,SD/MI,REG-4,Kalselteng,Startwork,PIJAR SEKOLAH On Cloud
+Rosa,My Indibiz,23,6,2026,17:02,Resume,Edu,147001021,31418263,MTs Negeri 26 Manokwari,SMP/MTS,REG-5,Papua Barat,Complete,PIJAR SEKOLAH On Cloud
+Rosa,NCX/BIMA,29,7,2026,12:05,Resume,Edu,1-43000001022,40093271,SDIT 9 Jakarta Pusat,SD/MI,REG-2,Jakarta Centrum,CANCEL,Tidak Ada Keterangan
+Rosa,SCONE/FABD,26,6,2026,17:05,Modify,Edu,SC1002241023,14342190,SDIT 19 Palembang,SD/MI,REG-1,Sumbagsel,Complete,Pijar Sekolah Flatrate with Standalone
+Helmi,NCX/BIMA,21,6,2026,11:17,New Install,Edu,1-43000001024,81812753,SMA Negeri 2 Banjarmasin,SMA/MA,REG-4,Kalselteng,Startwork,PIJAR SEKOLAH On Cloud
+Fredy,My Indibiz,30,6,2026,11:09,Resume,Edu,147001025,75037466,SMPIT 4 Bandung,SMP/MTS,REG-2,Bandung,Startwork,PIJAR SEKOLAH On Cloud
+Rosa,My Indibiz,21,6,2026,07:24,New Install,Edu,147001026,37165739,SMA Islam 5 Bandar Lampung,SMA/MA,REG-1,Lampung Bengkulu,Startwork,Pijar Sekolah Flatrate with Standalone
+Tegar,My Indibiz,29,6,2026,08:35,Resume,Edu,147001027,29742359,SMP Muhammadiyah 27 Denpasar,SMP/MTS,REG-3,Bali,DOES NOT EXIST,Pijar Sekolah Flatrate with Connectivity
+Rosa,My Indibiz,25,7,2026,12:45,New Install,Edu,147001028,32479187,SD Negeri 23 Solo,SD/MI,REG-3,Solo Jateng Timur,Complete,PIJAR SEKOLAH On Cloud
+Fredy,My Indibiz,30,6,2026,08:53,New Install,Edu,147001029,35622798,MAK Negeri 29 Banjarmasin,SMK/MAK,REG-4,Kalselteng,Startwork,PIJAR SEKOLAH On Cloud
+Helmi,SCONE/FABD,4,8,2026,07:49,Modify,Edu,SC1002241030,46452275,SMP Negeri 27 Yogyakarta,SMP/MTS,REG-3,Yogya Jateng Selatan,Startwork,Pijar Sekolah Flatrate with Connectivity
+Helmi,NCX/BIMA,19,7,2026,17:22,Resume,Edu,1-43000001031,79180076,SD Islam 9 Palembang,SD/MI,REG-1,Sumbagsel,Startwork,PIJAR SEKOLAH On Cloud
+Tegar,NCX/BIMA,18,6,2026,13:56,Resume,Edu,1-43000001032,75882451,SMA Kristen 20 Pekanbaru,SMA/MA,REG-1,Riau,CANCEL,Pijar Sekolah Flatrate with Standalone
+Fredy,SCONE/FABD,6,8,2026,13:01,Resume,Edu,SC1002241033,77381453,MI Nurul 3 Bekasi,SD/MI,REG-2,Bekasi Karawang,Complete,PIJAR SEKOLAH On Cloud
+Fiqih,SCONE/FABD,17,7,2026,09:13,Modify,Edu,SC1002241034,37004624,SMPIT 28 Bekasi,SMP/MTS,REG-2,Bekasi Karawang,Complete,Pijar Sekolah Flatrate with Connectivity
+Fredy,My Indibiz,3,8,2026,13:46,Resume,Edu,147001035,66836684,MTs Negeri 28 Balikpapan,SMP/MTS,REG-4,Balikpapan,Complete,Pijar Sekolah Flatrate with Connectivity
+Fredy,NCX/BIMA,20,6,2026,16:49,New Install,Edu,1-43000001036,23323308,SMA Kristen 22 Kediri,SMA/MA,REG-3,Jatim Barat,CANCEL,Tidak Ada Keterangan
+Fredy,NCX/BIMA,24,7,2026,09:24,Resume,Edu,1-43000001037,44567789,MAK Negeri 14 Jayapura,SMK/MAK,REG-5,Papua,Startwork,PIJAR SEKOLAH On Cloud
+Fiqih,NCX/BIMA,18,8,2026,11:59,Modify,Edu,1-43000001038,18838422,SMK Negeri 14 Pekanbaru,SMK/MAK,REG-1,Riau,Startwork,PIJAR SEKOLAH On Cloud
+Fiqih,NCX/BIMA,7,8,2026,15:32,New Install,Edu,1-43000001039,14703184,SMK Negeri 6 Solo,SMK/MAK,REG-3,Solo Jateng Timur,Complete,Pijar Sekolah Flatrate with Connectivity
+Fiqih,My Indibiz,9,7,2026,12:55,Modify,Edu,147001040,99269881,SMP Negeri 27 Mataram,SMP/MTS,REG-3,Nusa Tenggara,CANCEL,Pijar Sekolah Flatrate with Connectivity
+Helmi,SCONE/FABD,6,7,2026,14:44,Modify,Edu,SC1002241041,59598662,MAK Negeri 14 Banjarmasin,SMK/MAK,REG-4,Kalselteng,Startwork,Pijar Sekolah Flatrate with Standalone
+Fredy,SCONE/FABD,7,8,2026,08:26,Modify,Edu,SC1002241042,82367033,MA Negeri 28 Banda Aceh,SMA/MA,REG-1,Aceh,Complete,Pijar Sekolah Flatrate with Standalone
+Fiqih,My Indibiz,5,8,2026,14:16,Resume,Edu,147001043,51924270,SMP Muhammadiyah 8 Bandar Lampung,SMP/MTS,REG-1,Lampung Bengkulu,Complete,Pijar Sekolah Flatrate with Standalone
+Tegar,NCX/BIMA,26,7,2026,13:32,Modify,Edu,1-43000001044,27132423,MAK Negeri 28 Yogyakarta,SMK/MAK,REG-3,Yogya Jateng Selatan,Complete,PIJAR SEKOLAH On Cloud
+Rosa,NCX/BIMA,8,7,2026,14:33,New Install,Edu,1-43000001045,32531666,SMPIT 1 Palembang,SMP/MTS,REG-1,Sumbagsel,Complete,PIJAR SEKOLAH On Cloud
+Fiqih,My Indibiz,4,7,2026,09:01,New Install,Edu,147001046,51684966,SD Negeri 3 Palu,SD/MI,REG-5,Sulbagteng,Complete,Pijar Sekolah Flatrate with Connectivity
+Helmi,SCONE/FABD,14,7,2026,11:00,Resume,Edu,SC1002241047,40249068,MI Nurul 12 Jayapura,SD/MI,REG-5,Papua,CANCEL,PIJAR SEKOLAH On Cloud
+Helmi,My Indibiz,13,7,2026,09:31,New Install,Edu,147001048,11705748,MA Negeri 2 Malang,SMA/MA,REG-3,Jatim Timur,Complete,Tidak Ada Keterangan
+Helmi,SCONE/FABD,24,6,2026,11:41,New Install,Edu,SC1002241049,36267744,SMA Kristen 6 Tasikmalaya,SMA/MA,REG-2,Priangan Timur,Complete,Tidak Ada Keterangan
+Fredy,SCONE/FABD,17,7,2026,10:24,New Install,Edu,SC1002241050,92852036,MI Nurul 20 Manokwari,SD/MI,REG-5,Papua Barat,Startwork,Pijar Sekolah Flatrate with Connectivity
+Fiqih,NCX/BIMA,19,7,2026,09:57,Resume,Edu,1-43000001051,68100238,SDIT 19 Yogyakarta,SD/MI,REG-3,Yogya Jateng Selatan,DOES NOT EXIST,PIJAR SEKOLAH On Cloud
+Fiqih,My Indibiz,14,7,2026,13:06,Modify,Edu,147001052,10725916,SMK Muhammadiyah 24 Yogyakarta,SMK/MAK,REG-3,Yogya Jateng Selatan,Startwork,Pijar Sekolah Flatrate with Connectivity
+Fredy,My Indibiz,4,8,2026,12:30,Resume,Edu,147001053,69460156,MA Negeri 16 Padang,SMA/MA,REG-1,Sumbar Jambi,Startwork,Tidak Ada Keterangan
+Helmi,SCONE/FABD,11,7,2026,13:50,New Install,Edu,SC1002241054,89675715,MAK Negeri 13 Palembang,SMK/MAK,REG-1,Sumbagsel,Complete,Pijar Sekolah Flatrate with Standalone
