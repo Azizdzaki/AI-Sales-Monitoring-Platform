@@ -13,11 +13,12 @@ Platform web internal untuk memantau penjualan produk **Pijar Sekolah** ke sekol
 5. [Tech Stack](#tech-stack)
 6. [Instalasi dan Menjalankan](#instalasi-dan-menjalankan)
 7. [Environment Variables](#environment-variables)
-8. [Struktur Proyek](#struktur-proyek)
-9. [Model Data](#model-data)
-10. [Aturan dan Informasi Penting](#aturan-dan-informasi-penting)
-11. [Pemecahan Masalah](#pemecahan-masalah)
-12. [Dokumen Proyek](#dokumen-proyek)
+8. [Deploy ke Vercel](#deploy-ke-vercel)
+9. [Struktur Proyek](#struktur-proyek)
+10. [Model Data](#model-data)
+11. [Aturan dan Informasi Penting](#aturan-dan-informasi-penting)
+12. [Pemecahan Masalah](#pemecahan-masalah)
+13. [Dokumen Proyek](#dokumen-proyek)
 
 ## Tujuan
 
@@ -193,6 +194,15 @@ Simpan di file `.env` di akar proyek. File ini ada di `.gitignore`, **jangan per
 | `SUPABASE_SERVICE_ROLE_KEY` | Project Settings, API, kunci service_role | **Rahasia.** Dipakai server untuk membuat akun dari menu Daftar Akun. |
 | `NEXT_PUBLIC_SITE_URL` | Isi sendiri | Contoh: `http://localhost:3000`. Dipakai untuk link di email konfirmasi. |
 
+## Deploy ke Vercel
+
+1. Push kode ke GitHub, lalu impor repositori di Vercel. Pengaturan Build and Output dibiarkan bawaan. Skrip `postinstall` (`prisma generate`) membuat Prisma Client otomatis saat build.
+2. Isi keenam environment variable dari bagian [Environment Variables](#environment-variables). Tandai `SUPABASE_SERVICE_ROLE_KEY` sebagai Sensitive. Isi `NEXT_PUBLIC_SITE_URL` dengan alamat Vercel, lalu deploy ulang bila alamatnya baru diketahui setelah deploy pertama.
+3. Di bagian Optional Integrations, jangan tambahkan Supabase atau Prisma Postgres. Aplikasi memakai project Supabase yang sudah ada.
+4. Di Supabase, buka Authentication, URL Configuration. Isi Site URL dengan alamat Vercel dan tambahkan `https://alamat-vercel-kamu/auth/callback` ke Redirect URLs.
+5. Di Vercel, buka Settings, Functions, lalu pilih region Singapore (sin1) agar dekat dengan database.
+6. Migrasi dan seed tidak dijalankan di Vercel. Lakukan dari komputer lokal ke database yang sama.
+
 ## Struktur Proyek
 
 ```
@@ -237,7 +247,7 @@ guideline-pijar-sekolah-monitoring/   Aturan kerja, rencana, dan keputusan
 5. **Hak edit dicek di server**, bukan hanya disembunyikan di tampilan.
 6. **Akun baru dari menu Daftar Akun** dibuat lewat Supabase Admin API memakai `SUPABASE_SERVICE_ROLE_KEY`. Email langsung terkonfirmasi, tanpa email undangan.
 7. **Keamanan:** jangan commit `.env`, jangan bagikan kunci service_role, dan jangan mengimpor `src/lib/supabase/admin.ts` dari komponen client.
-8. **Login diminta ulang setiap server dinyalakan.** Tiap `npm run dev` atau `npm run start` membuat ID baru (`src/lib/boot.ts`). Sesi login lama di browser otomatis ditolak dan pengguna diarahkan ke `/login`. Hot reload saat mengedit kode tidak mengubah ID ini, jadi tidak perlu login ulang saat menyimpan file. Cara ini cocok untuk satu server lokal. Bila nanti di-deploy ke beberapa instance (misalnya Vercel), pengecekan ini perlu dinonaktifkan.
+8. **Login diminta ulang setiap server dinyalakan.** Tiap `npm run dev` atau `npm run start` membuat ID baru (`src/lib/boot.ts`). Sesi login lama di browser otomatis ditolak dan pengguna diarahkan ke `/login`. Hot reload saat mengedit kode tidak mengubah ID ini, jadi tidak perlu login ulang saat menyimpan file. Pengecekan ini **otomatis mati di Vercel**, karena di sana permintaan dilayani banyak instance dengan ID berbeda. Di platform lain, matikan dengan environment variable `REQUIRE_LOGIN_ON_RESTART=false`.
 9. **Project Supabase gratis di-pause** otomatis bila lama tidak dipakai. Restore dari dashboard Supabase sebelum menjalankan aplikasi.
 10. Versi Next.js ini bisa punya perbedaan dari yang umum diketahui. Baca `AGENTS.md` dan dokumen di `node_modules/next/dist/docs/` sebelum mengubah kode.
 
