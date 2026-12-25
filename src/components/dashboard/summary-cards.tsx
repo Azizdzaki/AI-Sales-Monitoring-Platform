@@ -1,6 +1,5 @@
 import { School, Target, TriangleAlert, TrendingUp } from "lucide-react";
 import { prisma } from "@/lib/prisma";
-import { cn } from "@/lib/utils";
 import type { Prisma } from "@prisma/client";
 import { classifyChurnRisk } from "@/lib/churn";
 
