@@ -16,6 +16,13 @@ export default async function AppLayout({ children }: { children: React.ReactNod
 
   const user = await getCurrentUser();
 
+  // Penjaga login. middleware.ts berada di akar proyek sehingga tidak dijalankan
+  // Next.js (proyek memakai folder src/), jadi pengecekan dilakukan di sini.
+  // Pengecekan ini juga berlaku saat pengecekan ID server dimatikan (Vercel).
+  if (!user) {
+    redirect("/login");
+  }
+
   return (
     <div className="flex h-screen">
       <aside className="flex w-64 shrink-0 flex-col border-r border-border py-4">

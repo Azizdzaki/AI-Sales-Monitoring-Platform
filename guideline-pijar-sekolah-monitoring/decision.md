@@ -119,3 +119,10 @@ Setiap kali mengambil keputusan karena requirement ambigu di PRD/data, catat di 
   **Keputusan:** Ditambahkan skrip `postinstall: prisma generate` di `package.json`. Pengecekan ID server dimatikan otomatis bila `VERCEL` terdefinisi, atau bila `REQUIRE_LOGIN_ON_RESTART=false` (`isBootCheckEnabled` di `src/lib/boot.ts`). Di lokal tetap aktif.
   **Alasan:** Mencegah build gagal dan loop login setelah deploy, tanpa menghilangkan fitur di lokal.
   **Pengujian:** `npm run build` di salinan terpisah sukses (16 halaman). Hasil build dijalankan dua kali: dengan `VERCEL=1` sesi tanpa cap server diterima (HTTP 200) dan login lewat form asli stabil pada 3 putaran buka halaman; tanpa `VERCEL` sesi yang sama diarahkan ke `/session-reset`.
+
+---
+
+- **[2026-12-25] Konteks:** Setelah deploy ke Vercel, uji build produksi lokal dengan `VERCEL=1` menunjukkan pengunjung tanpa login bisa membuka `/dashboard` dan melihat data. Penyebab: `middleware.ts` di akar tidak dijalankan (proyek memakai `src/`), dan penjaga login yang ada hanyalah pengecekan ID server di `(app)/layout.tsx`, yang ikut mati di Vercel.
+  **Keputusan:** `(app)/layout.tsx` kini mengalihkan ke `/login` bila `getCurrentUser()` bernilai null, terlepas dari status pengecekan ID server.
+  **Pengujian:** build produksi lokal dengan `VERCEL=1`: `/`, `/dashboard`, `/performa`, `/sekolah`, `/akun` tanpa login berujung ke `/login`. Setelah login lewat form asli, kelima halaman itu 200 pada dua putaran.
+  **Catatan:** Memindahkan `middleware.ts` ke `src/middleware.ts` tetap disarankan sebagai penjaga lapis pertama.
